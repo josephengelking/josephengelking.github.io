@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"automated-chessboard-chessgpt","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"QQtpo9o6yB3BWdkbFS6CH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3DLJOn0naSYIAaG8DyhB9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
