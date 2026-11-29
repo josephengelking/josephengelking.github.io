@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0_vr8rklkvac8.css","style"]
+:HL["/_next/static/chunks/1rm86w575_ieb.css","style"]
 :HL["/headshot-display.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"parallel-elastic-ankle-prosthetic-component","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"3DLJOn0naSYIAaG8DyhB9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"33j2qL-sYyoYeXrnp-9rp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
