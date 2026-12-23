@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/1rm86w575_ieb.css","style"]
+:HL["/_next/static/chunks/1p05_sc2vq232.css","style"]
 :HL["/headshot-display.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"haptic-glove-for-parkinsons","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
-0:{"b":"UpHDz2PNkB_JWZLatoKKp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sdz_jJP-ZbAGb56oq650c","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
